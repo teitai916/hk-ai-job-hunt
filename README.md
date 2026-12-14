@@ -33,7 +33,9 @@
 hk-ai-job-hunt/
 ├── SKILL.md                        # 技能主體：觸發詞、8 步流程、規則（含作者個人偏好）
 ├── README.md                       # 本文件
+├── LICENSE                         # MIT
 ├── .gitignore                      # 擋掉個人 CV 底稿、output/、__pycache__
+├── .gitattributes                  # 統一 LF 換行（mac / Linux 使用者）
 ├── skill.png                       # 技能圖示
 ├── scripts/
 │   ├── parse_emails.py             # 郵件 / HTML → jobs.json（僅標準庫）
@@ -165,7 +167,7 @@ cp references/base-cv-template.example.md references/base-cv-template.md
 
 ## 7. 授權與免責
 
-本技能為個人工作流整理，未附授權文件；若要公開發佈，建議自行加上 `LICENSE`（MIT 最常見）。
+本技能以 **MIT License** 發佈，© 2026 teitai916，全文見 [`LICENSE`](LICENSE)。可自由使用、修改、再發佈，保留版權聲明即可。
 腳本按「所見即所審」原則保持可讀、無壓縮／混淆程式碼，但**不保證**對任何招聘平台的解析結果正確——平台改版會導致解析失效，請自行核對匯入結果。
 
 使用本技能投遞職位時，請自行確認職位真實性與個資披露範圍。
