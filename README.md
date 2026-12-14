@@ -1,5 +1,7 @@
 # hk-ai-job-hunt
 
+_中文版；English version: [README-EN.md](README-EN.md)._
+
 香港求職流水線技能（WorkBuddy Skill）。把「收職缺郵件 → 去重分類 → Excel 追蹤表 → 按 JD 定制英文 CV → 投遞登記 → 下架檢查」標準化成一套可重複執行的流程。
 
 - 技能格式：`SKILL.md`（WorkBuddy / Claude Skills 通用開放格式）
@@ -32,7 +34,8 @@
 ```
 hk-ai-job-hunt/
 ├── SKILL.md                        # 技能主體：觸發詞、8 步流程、規則（含作者個人偏好）
-├── README.md                       # 本文件
+├── README.md                       # 本文件（中文）
+├── README-EN.md                    # 英文版
 ├── LICENSE                         # MIT
 ├── .gitignore                      # 擋掉個人 CV 底稿、output/、__pycache__
 ├── .gitattributes                  # 統一 LF 換行（mac / Linux 使用者）
