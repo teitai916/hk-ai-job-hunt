@@ -1,0 +1,110 @@
+[
+  {
+    "company": "HSBC",
+    "title": "AI Solution Architect",
+    "salary": "HK$45,000-60,000/月",
+    "location": "中環",
+    "visa": "需有效工作簽證",
+    "url": "https://hk.jobsdb.com/jobs/ai-solution-architect-hsbc-001",
+    "jd_requirements": [
+      "設計企業級 AI/ML 解決方案架構，主導技術售前",
+      "熟悉 LLM、RAG 與雲端平台（AWS/Azure）",
+      "5 年以上解決方案架構或相關經驗",
+      "與業務及技術持份者溝通，把需求轉為方案"
+    ],
+    "source": "JobsDB",
+    "date_found": "2026-10-20"
+  },
+  {
+    "company": "HSBC Limited",
+    "title": "AI Solution Architect",
+    "salary": "",
+    "location": "Central",
+    "visa": "",
+    "url": "https://www.linkedin.com/jobs/view/ai-solution-architect-hsbc-002",
+    "jd_requirements": [
+      "Enterprise AI/ML solution architecture",
+      "LLM/RAG, AWS/Azure",
+      "5+ years solution architecture experience"
+    ],
+    "source": "LinkedIn",
+    "date_found": "2026-10-21"
+  },
+  {
+    "company": "SmartMore 創新奇智",
+    "title": "AI 解決方案工程師",
+    "salary": "月薪 HK$30,000-42,000",
+    "location": "觀塘",
+    "visa": "歡迎新來港人士",
+    "url": "https://hk.jobsdb.com/jobs/ai-solution-engineer-smartmore-003",
+    "jd_requirements": [
+      "電腦視覺／製造業 AI 項目交付",
+      "Python、TensorFlow/PyTorch",
+      "與客戶對接，撰寫技術方案",
+      "2 年以上相關經驗"
+    ],
+    "source": "JobsDB",
+    "date_found": "2026-10-20"
+  },
+  {
+    "company": "Octopus 八達通",
+    "title": "AI Product Manager",
+    "salary": "年薪 HK$720,000-900,000",
+    "location": "灣仔",
+    "visa": "",
+    "url": "https://www.linkedin.com/jobs/view/ai-product-manager-octopus-004",
+    "jd_requirements": [
+      "推動 AI 產品路線圖",
+      "熟悉數據分析與用戶研究",
+      "FinTech 背景優先",
+      "跨部門協作"
+    ],
+    "source": "LinkedIn",
+    "date_found": "2026-10-19"
+  },
+  {
+    "company": "Cyberport 初創企業",
+    "title": "MLOps Engineer",
+    "salary": "",
+    "location": "數碼港",
+    "visa": "可贊簽證",
+    "url": "https://hk.jobsdb.com/jobs/mlops-engineer-cyberport-005",
+    "jd_requirements": [
+      "Kubernetes、CI/CD、模型監控",
+      "MLflow 或同類工具",
+      "基礎設施即代碼（IaC）"
+    ],
+    "source": "JobsDB",
+    "date_found": "2026-10-21"
+  },
+  {
+    "company": "新鴻基地產 Sun Hung Kai Properties",
+    "title": "Manager - Digital & Technology (AI)",
+    "salary": "HK$50,000-70,000/月",
+    "location": "中環",
+    "visa": "",
+    "url": "https://hk.jobsdb.com/jobs/digital-technology-ai-shk-006",
+    "jd_requirements": [
+      "推動集團數碼轉型，把 AI 落地到物業管理及建築流程",
+      "熟悉 LLM、RAG、數據平台與雲端架構",
+      "管理數碼化項目交付，對接業務與科技團隊"
+    ],
+    "source": "JobsDB",
+    "date_found": "2026-10-21"
+  },
+  {
+    "company": "MTR Corporation",
+    "title": "Data Scientist (AI Solutions)",
+    "salary": "年薪 HK$700,000-900,000",
+    "location": "九龍灣",
+    "visa": "歡迎新來港人士",
+    "url": "https://www.linkedin.com/jobs/view/data-scientist-ai-mtr-007",
+    "jd_requirements": [
+      "鐵路營運數據分析與 AI 模型開發",
+      "Python、機器學習、MLOps",
+      "與車務及工程部門合作落地智能系統"
+    ],
+    "source": "LinkedIn",
+    "date_found": "2026-10-21"
+  }
+]

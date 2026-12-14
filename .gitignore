@@ -1,0 +1,22 @@
+# ---- 個人資料：絕對不要提交 ----
+# 你的真實 CV 底稿（含電話／email／經歷）
+references/base-cv-template.md
+# 技能產出（CV、追蹤表、職缺 JSON、郵件）
+output/
+*.xlsx
+*.docx
+*.pdf
+*.eml
+*.mbox
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- 打包產物 / 系統檔 ----
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini

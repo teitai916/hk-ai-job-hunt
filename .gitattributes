@@ -1,0 +1,6 @@
+# 正規化換行：技能要被 macOS / Linux 使用者 clone，統一用 LF
+* text=auto
+*.py   text eol=lf
+*.md   text eol=lf
+*.json text eol=lf
+*.png  binary
